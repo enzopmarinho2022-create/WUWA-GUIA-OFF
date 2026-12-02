@@ -1,0 +1,311 @@
+
+
+/* =================================
+   CONFIGURAÇÕES GERAIS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #08080c;
+    color: white;
+}
+
+
+/* =================================
+   CABEÇALHO
+================================= */
+
+header {
+    background-color: #111116;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 1px solid #302747;
+}
+
+header h1 {
+    color: #b69aff;
+    font-size: 32px;
+    letter-spacing: 3px;
+}
+
+header p {
+    color: #bdbdc8;
+    margin-top: 10px;
+}
+
+/* MENU */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b69aff;
+}
+
+
+/* =================================
+   BANNER
+================================= */
+
+.banner {
+    background:
+        linear-gradient(rgba(0,0,0,0.45),
+                        rgba(0,0,0,0.75)),
+        url("imagens/banner.jpg");
+
+    background-size: cover;
+    background-position: center;
+
+    /* Removido o height: 380px para não espremer os elementos */
+    /* Padding apenas em cima e embaixo (30px 0) para a imagem encostar nas laterais */
+    padding: 30px 0;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.banner img {
+    width: 75%;
+    max-height: 450px; /* Limita a altura para a imagem não ficar gigante na tela */
+    object-fit: cover; /* Garante que a imagem preencha tudo sem distorcer */
+    display: block;
+    margin: 20px 0;    /* Cria um respiro entre a imagem, o título e o parágrafo */
+    border-radius: 16px;
+}
+
+.banner h2 {
+    font-size: 38px;
+    margin-bottom: 10px;
+    padding: 0 20px;   /* Evita que o texto encoste nas bordas em telas pequenas */
+}
+
+.banner p {
+    color: #dddddf;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    padding: 0 20px;
+}
+
+
+
+/* =================================
+   BOTÃO PRINCIPAL
+================================= */
+
+.botao {
+    background-color: #8b5cf6;
+    color: white;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 13px 24px;
+    border-radius: 8px;
+
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background-color: #7042cf;
+    transform: translateY(-4px);
+}
+
+
+/* =================================
+   SEÇÃO DE PERSONAGENS
+================================= */
+
+.personagens {
+    padding: 50px;
+}
+
+.personagens h2 {
+    font-size: 32px;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.subtitulo {
+    color: #aaaab8;
+    margin-bottom: 30px;
+}
+.personagens p{
+    text-align: center;
+}
+
+
+/* =================================
+   ORGANIZAÇÃO DOS CARDS
+================================= */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 1070px;
+    margin: 0 auto; /* Centraliza os cards na tela */
+}
+
+
+/* =================================
+   CARD INDIVIDUAL
+================================= */
+
+.card {
+    background-color: #181820;
+
+    width: 340px;
+    padding: 20px;
+
+    border: 1px solid #34303f;
+    border-radius: 14px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.35);
+
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* EFEITO AO PASSAR O MOUSE */
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a78bfa;
+    box-shadow: 0 12px 25px rgba(139,92,246,0.2);
+}
+
+
+/* =================================
+   IMAGENS DOS PERSONAGENS
+================================= */
+
+.card img {
+    width: 100%;
+    height: 280px;
+
+    object-fit: cover;
+    border-radius: 8px;
+
+    display: block;
+}
+
+
+/* =================================
+   TEXTOS DOS CARDS
+================================= */
+
+.card h3 {
+    color: #c4aaff;
+    font-size: 24px;
+    margin: 15px 0;
+}
+
+.card h4 {
+    color: #b69aff;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #c5c5ce;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+
+/* =================================
+   BOTÕES DAS BUILDS
+================================= */
+
+.botao-card {
+    display: inline-block;
+
+    background-color: #34204f;
+    color: #d0b5ff;
+
+    text-decoration: none;
+    font-weight: bold;
+
+    padding: 10px 18px;
+    border-radius: 20px;
+
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.botao-card:hover {
+    background-color: #8b5cf6;
+    color: white;
+    transform: translateY(-3px);
+}
+.card a {
+    margin-top: auto;
+    align-self: center; /* Centraliza o botão na parte inferior do card */
+}
+
+
+/* =================================
+   SOBRE O PROJETO
+================================= */
+
+.sobre {
+    background-color: #111116;
+    text-align: center;
+    padding: 45px;
+}
+
+.sobre h2 {
+    color: #c4aaff;
+    margin-bottom: 15px;
+}
+
+.sobre p {
+    color: #bdbdc8;
+    line-height: 1.6;
+}
+
+
+/* =================================
+   RODAPÉ
+================================= */
+
+footer {
+    background-color: #08080c;
+    text-align: center;
+    padding: 30px;
+    color: #aaaab8;
+}
+
+footer h3 {
+    color: #c4aaff;
+    margin-bottom: 12px;
+}
+
+footer p {
+    font-size: 13px;
+    margin-top: 8px;
+}
